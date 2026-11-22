@@ -22,7 +22,7 @@ sessy_strategy:
   # cheapest_window_start_h, i.e. 02:00 to 02:00. Hour is cheap when rank <= N.
   cheapest_hours_n: 2          # Number of cheapest hours to charge in
   # Shared window start: the boiler reuses this value via the YAML alias below.
-  cheapest_window_start_h: &cheapest_window_start_h 2   # Window = start to start next day
+  cheapest_window_start_h: &cheapest_window_start_h 19   # Window = start to start next day
   cheapest_hours_margin: 0.05  # Min €/kWh by which a later hour in the window beats now to justify charging (P3)
 
   # ── Pricing ─────────────────────────────────────────────────────────
