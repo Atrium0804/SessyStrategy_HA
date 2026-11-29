@@ -77,8 +77,8 @@ class BoilerStrategy(hass.Hass):
     def initialize(self):
         # ── Weekly legionella prevention settings  ─────────────────────────────────────
         self.legionella_temp        = float(self.args.get("legionella_temp", 65))
-        self.legionella_hybrid_days = float(self.args.get("legionella_hybrid_days", 6))
-        self.legionella_boost_days  = float(self.args.get("legionella_boost_days", 7))
+        self.legionella_hybrid_days = float(self.args.get("legionella_hybrid_days", 7))
+        self.legionella_boost_days  = float(self.args.get("legionella_boost_days", 9))
 
         # ── Market price threshold strategy ───────────────────────────────────
         # Run heat pump when current market price is below this threshold
